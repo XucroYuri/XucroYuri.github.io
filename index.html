@@ -1,13 +1,12 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Xucro Yuri · 开源工具</title>
-  <meta name="description" content="Xucro Yuri：面向动画、AI 与 Agent 工作流的开源工具。">
+  <title>Xucro Yuri · Open-source tools</title>
+  <meta name="description" content="Xucro Yuri: open-source tools for animation, AI, and agent workflows.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="alternate" hreflang="en" href="en/">
-  <link rel="alternate" hreflang="zh-Hans" href="./">
+  <link rel="canonical" href="https://xucroyuri.github.io/">
   <link rel="stylesheet" href="css/site.css">
   <link rel="stylesheet" href="css/site-v1-tight.css" data-oss-variant="v1" disabled>
   <link rel="stylesheet" href="css/site-v3-single.css" data-oss-variant="v3" disabled>
@@ -21,33 +20,22 @@
       link.disabled = false;
       document.documentElement.setAttribute("data-oss", v);
     }
-    document.addEventListener("DOMContentLoaded", function () {
-      var nodes = document.querySelectorAll("a.lang-link");
-      for (var i = 0; i < nodes.length; i++) {
-        try {
-          var u = new URL(nodes[i].getAttribute("href"), location.href);
-          u.searchParams.set("oss", v);
-          nodes[i].setAttribute("href", u.pathname + u.search + u.hash);
-        } catch (e) {}
-      }
-    });
   })();
   </script>
 </head>
 <body>
-  <a class="skip" href="#main">跳到正文</a>
+  <a class="skip" href="#main">Skip to content</a>
 
 
   <header class="masthead">
     <div class="masthead-inner">
       <a class="wordmark" href="#top">Xucro Yuri</a>
-      <nav class="site-nav" aria-label="主导航">
-        <a href="#about">关于</a>
-        <a href="#oss">开源</a>
-        <a href="#systems">系统</a>
-        <a href="#notes">笔记</a>
-        <a href="#contact">联络</a>
-        <a class="lang-link" href="en/" hreflang="en" lang="en">English</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#oss">Open source</a>
+        <a href="#systems">Systems</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -56,8 +44,8 @@
     <aside class="sidebar">
       <div class="portrait" aria-hidden="true"><span>XY</span></div>
       <p class="name">Xucro Yuri</p>
-      <p class="title">AI 产品与工程</p>
-      <p class="meta">开源工具</p>
+      <p class="title">AI product and engineering</p>
+      <p class="meta">Open-source tools</p>
       <ul class="social">
         <li>
           <a href="https://github.com/XucroYuri" rel="me noopener noreferrer" target="_blank">
@@ -76,62 +64,62 @@
 
     <main class="content" id="main">
       <section class="intro" id="about" aria-labelledby="intro-title">
-        <h1 id="intro-title">开源工具</h1>
-        <p class="lead">编写并发布面向动画、AI 与 Agent 工作流的开源工具。</p>
+        <h1 id="intro-title">Open-source tools</h1>
+        <p class="lead">I write and publish open-source tools for animation, AI, and agent workflows.</p>
         <ul class="tags">
-          <li>AI 产品与工程</li>
-          <li>开源工具</li>
-          <li>Agent 工作流</li>
-          <li>动画与 AI</li>
-          <li>企业信息化</li>
-          <li>渠道与供应链</li>
+          <li>AI product and engineering</li>
+          <li>Open-source tools</li>
+          <li>Agent workflows</li>
+          <li>Animation and AI</li>
+          <li>Enterprise information systems</li>
+          <li>Channels and supply chain</li>
         </ul>
       </section>
 
       <section id="oss" aria-labelledby="oss-title">
-        <h2 id="oss-title">开源项目</h2>
-        <p class="section-lead">公开的原创仓库，默认按最近一次代码推送排列，也可按星标查看。列表随 GitHub 自动变化。</p>
+        <h2 id="oss-title">Open-source projects</h2>
+        <p class="section-lead">Public, original repositories, ordered by last push by default. You can also sort by stars. The list refreshes from GitHub.</p>
         <p id="oss-status" class="oss-status" hidden></p>
         <div id="oss-sort"></div>
         <ul id="oss-list" class="oss-list"></ul>
       </section>
 
       <section id="systems" aria-labelledby="systems-title">
-        <h2 id="systems-title">选列的职业系统</h2>
-        <p class="section-lead">商业系统不提供源码链接。下列只列模块标签。</p>
+        <h2 id="systems-title">Selected professional systems</h2>
+        <p class="section-lead">Source code for commercial systems is not linked here. Entries are module tags only.</p>
 
         <div class="work-list">
           <article class="work-item">
-            <h3>动画全流程辅助</h3>
+            <h3>End-to-end animation assistance</h3>
             <ul class="tags">
-              <li>协同流程</li>
-              <li>模型路由</li>
-              <li>编排与重试</li>
-              <li>成本与人工审核</li>
-              <li>模型训练</li>
+              <li>Collaborative workflow</li>
+              <li>Model routing</li>
+              <li>Orchestration and retries</li>
+              <li>Cost and human review</li>
+              <li>Model training</li>
               <li>TTS</li>
-              <li>视频理解</li>
+              <li>Video understanding</li>
             </ul>
           </article>
 
           <article class="work-item">
-            <h3>视频内容理解 · 发明专利申请</h3>
+            <h3>Video understanding · patent application</h3>
           </article>
 
           <article class="work-item">
-            <h3>渠道订货与商品扫码</h3>
+            <h3>Channel ordering and product scanning</h3>
             <ul class="tags">
-              <li>订货流程</li>
-              <li>商品扫码</li>
-              <li>核销与反馈</li>
-              <li>数据与流程设计</li>
+              <li>Ordering workflow</li>
+              <li>Product scanning</li>
+              <li>Verification and feedback</li>
+              <li>Data and process design</li>
             </ul>
           </article>
 
           <article class="work-item">
-            <h3>一物一码追溯与综合经营</h3>
+            <h3>Item-level traceability and operations</h3>
             <ul class="tags">
-              <li>一物一码</li>
+              <li>Item-level codes</li>
               <li>WMS</li>
               <li>ERP</li>
               <li>POS</li>
@@ -140,27 +128,27 @@
           </article>
 
           <article class="work-item">
-            <h3>ERP / OA / WMS 部署</h3>
+            <h3>ERP / OA / WMS deployment</h3>
             <ul class="tags">
               <li>ERP</li>
               <li>OA</li>
               <li>WMS</li>
-              <li>部署</li>
+              <li>Deployment</li>
             </ul>
           </article>
         </div>
       </section>
 
       <section id="notes" aria-labelledby="notes-title">
-        <h2 id="notes-title">笔记</h2>
+        <h2 id="notes-title">Notes</h2>
         <div class="notes">
-          <p>不定期在 X 上写产品、工程与工具相关的公开笔记，不在本页另建博客列表。</p>
+          <p>I post occasional public notes on product, engineering, and tools on X. This page does not keep a separate blog index.</p>
           <p><a href="https://x.com/XucroYuri" rel="me noopener noreferrer" target="_blank">x.com/XucroYuri</a></p>
         </div>
       </section>
 
       <section id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">联络</h2>
+        <h2 id="contact-title">Contact</h2>
         <ul class="contact-list">
           <li><span>GitHub</span> <a href="https://github.com/XucroYuri" rel="me noopener noreferrer" target="_blank">XucroYuri</a></li>
           <li><span>X</span> <a href="https://x.com/XucroYuri" rel="me noopener noreferrer" target="_blank">@XucroYuri</a></li>
@@ -171,8 +159,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© Xucro Yuri。</span>
-      <span>静态页，由 GitHub Pages 托管。</span>
+      <span>© Xucro Yuri. Static site on GitHub Pages.</span>
     </div>
   </footer>
   <script src="js/repos.js" data-exclude="js/repos-exclude.json"></script>
