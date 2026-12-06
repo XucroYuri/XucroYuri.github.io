@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xucro Yuri · 开源工具</title>
+  <meta name="description" content="Xucro Yuri：面向动画、AI 与 Agent 工作流的开源工具。">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="en/">
+  <link rel="alternate" hreflang="zh-Hans" href="./">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/site-v1-tight.css" data-oss-variant="v1" disabled>
+  <link rel="stylesheet" href="css/site-v3-single.css" data-oss-variant="v3" disabled>
+  <script>
+  (function () {
+    var allowed = { v1: true, v3: true };
+    var v = new URLSearchParams(location.search).get("oss");
+    if (!v || !allowed[v]) return;
+    var link = document.querySelector('link[data-oss-variant="' + v + '"]');
+    if (link) {
+      link.disabled = false;
+      document.documentElement.setAttribute("data-oss", v);
+    }
+    document.addEventListener("DOMContentLoaded", function () {
+      var nodes = document.querySelectorAll("a.lang-link");
+      for (var i = 0; i < nodes.length; i++) {
+        try {
+          var u = new URL(nodes[i].getAttribute("href"), location.href);
+          u.searchParams.set("oss", v);
+          nodes[i].setAttribute("href", u.pathname + u.search + u.hash);
+        } catch (e) {}
+      }
+    });
+  })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="wordmark" href="#top">Xucro Yuri</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#oss">开源</a>
+        <a href="#systems">系统</a>
+        <a href="#notes">笔记</a>
+        <a href="#contact">联络</a>
+        <a class="lang-link" href="en/" hreflang="en" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap page" id="top">
+    <aside class="sidebar">
+      <div class="portrait" aria-hidden="true"><span>XY</span></div>
+      <p class="name">Xucro Yuri</p>
+      <p class="title">AI 产品与工程</p>
+      <p class="meta">开源工具</p>
+      <ul class="social">
+        <li>
+          <a href="https://github.com/XucroYuri" rel="me noopener noreferrer" target="_blank">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.87c.68 0 1.36.09 2 .26 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://x.com/XucroYuri" rel="me noopener noreferrer" target="_blank">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12.6.75h2.45l-5.36 6.13L16 15.25h-4.94L7.4 10.16 3.03 15.25H.57l5.73-6.55L0 .75h5.06l3.4 4.64L12.6.75Zm-.86 13.07h1.36L4.32 2.14H2.86l8.88 11.68Z"/></svg>
+            @XucroYuri
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <main class="content" id="main">
+      <section class="intro" id="about" aria-labelledby="intro-title">
+        <h1 id="intro-title">开源工具</h1>
+        <p class="lead">编写并发布面向动画、AI 与 Agent 工作流的开源工具。</p>
+        <ul class="tags">
+          <li>AI 产品与工程</li>
+          <li>开源工具</li>
+          <li>Agent 工作流</li>
+          <li>动画与 AI</li>
+          <li>企业信息化</li>
+          <li>渠道与供应链</li>
+        </ul>
+      </section>
+
+      <section id="oss" aria-labelledby="oss-title">
+        <h2 id="oss-title">开源项目</h2>
+        <p class="section-lead">公开的原创仓库，默认按最近一次代码推送排列，也可按星标查看。列表随 GitHub 自动变化。</p>
+        <p id="oss-status" class="oss-status" hidden></p>
+        <div id="oss-sort"></div>
+        <ul id="oss-list" class="oss-list"></ul>
+      </section>
+
+      <section id="systems" aria-labelledby="systems-title">
+        <h2 id="systems-title">选列的职业系统</h2>
+        <p class="section-lead">商业系统不提供源码链接。下列只列模块标签。</p>
+
+        <div class="work-list">
+          <article class="work-item">
+            <h3>动画全流程辅助</h3>
+            <ul class="tags">
+              <li>协同流程</li>
+              <li>模型路由</li>
+              <li>编排与重试</li>
+              <li>成本与人工审核</li>
+              <li>模型训练</li>
+              <li>TTS</li>
+              <li>视频理解</li>
+            </ul>
+          </article>
+
+          <article class="work-item">
+            <h3>视频内容理解 · 发明专利申请</h3>
+          </article>
+
+          <article class="work-item">
+            <h3>渠道订货与商品扫码</h3>
+            <ul class="tags">
+              <li>订货流程</li>
+              <li>商品扫码</li>
+              <li>核销与反馈</li>
+              <li>数据与流程设计</li>
+            </ul>
+          </article>
+
+          <article class="work-item">
+            <h3>一物一码追溯与综合经营</h3>
+            <ul class="tags">
+              <li>一物一码</li>
+              <li>WMS</li>
+              <li>ERP</li>
+              <li>POS</li>
+              <li>BI</li>
+            </ul>
+          </article>
+
+          <article class="work-item">
+            <h3>ERP / OA / WMS 部署</h3>
+            <ul class="tags">
+              <li>ERP</li>
+              <li>OA</li>
+              <li>WMS</li>
+              <li>部署</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">笔记</h2>
+        <div class="notes">
+          <p>不定期在 X 上写产品、工程与工具相关的公开笔记，不在本页另建博客列表。</p>
+          <p><a href="https://x.com/XucroYuri" rel="me noopener noreferrer" target="_blank">x.com/XucroYuri</a></p>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">联络</h2>
+        <ul class="contact-list">
+          <li><span>GitHub</span> <a href="https://github.com/XucroYuri" rel="me noopener noreferrer" target="_blank">XucroYuri</a></li>
+          <li><span>X</span> <a href="https://x.com/XucroYuri" rel="me noopener noreferrer" target="_blank">@XucroYuri</a></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© Xucro Yuri。</span>
+      <span>静态页，由 GitHub Pages 托管。</span>
+    </div>
+  </footer>
+  <script src="js/repos.js" data-exclude="js/repos-exclude.json"></script>
+</body>
+</html>

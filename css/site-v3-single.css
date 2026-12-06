@@ -1,0 +1,62 @@
+/* OSS list layout variant v3: single column, same typography language.
+   Load after css/site.css. Preview: /?oss=v3  and  /en/?oss=v3
+   One linear reading path; each repo is a title band over a description band. */
+.oss-list {
+  display: grid;
+  grid-template-columns: minmax(0, 42em);
+  justify-content: start;
+  column-gap: 0;
+  row-gap: 8px;
+}
+@media (min-width: 801px) {
+  .oss-list {
+    display: grid;
+    grid-template-columns: minmax(0, 42em);
+    column-gap: 0;
+    row-gap: 8px;
+    align-items: start;
+  }
+}
+.oss-list li {
+  background: transparent;
+  border: 0;
+  border-radius: 3px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.oss-list li::before {
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--line-strong);
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+.oss-list li:hover,
+.oss-list li:focus-within {
+  background: transparent;
+}
+.oss-list li:hover::before,
+.oss-list li:focus-within::before {
+  background: var(--accent);
+  opacity: 1;
+  transform: none;
+}
+.oss-head {
+  padding: 8px 14px 5px 16px;
+  background: transparent;
+}
+.oss-list a.oss-name {
+  font-size: 18px;
+}
+.oss-desc {
+  margin: 0;
+  padding: 6px 14px 9px 16px;
+  background: var(--oss-desc-band);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--oss-desc-ink);
+  border-top: 0;
+}

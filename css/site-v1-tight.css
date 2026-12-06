@@ -1,0 +1,63 @@
+/* OSS list layout variant v1: tightened two-column, typographic hierarchy,
+   subtle title vs description color bands, quiet left rail (no card chrome).
+   Load after css/site.css. Preview: /?oss=v1  and  /en/?oss=v1 */
+.oss-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 801px) {
+  .oss-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 28px;
+    row-gap: 12px;
+    align-items: stretch;
+  }
+}
+.oss-list li {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  grid-template-columns: minmax(0, 1fr);
+  height: 100%;
+  align-self: stretch;
+  background: transparent;
+  border: 0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.oss-list li::before {
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--line-strong);
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+.oss-list li:hover,
+.oss-list li:focus-within {
+  background: transparent;
+}
+.oss-list li:hover::before,
+.oss-list li:focus-within::before {
+  background: var(--accent);
+  opacity: 1;
+  transform: none;
+}
+.oss-head {
+  padding: 9px 12px 6px 14px;
+  background: transparent;
+}
+.oss-desc {
+  margin: 0;
+  padding: 6px 12px 9px 14px;
+  background: var(--oss-desc-band);
+  border-top: 0;
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 100%;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--oss-desc-ink);
+}
